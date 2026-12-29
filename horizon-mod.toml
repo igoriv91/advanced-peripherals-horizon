@@ -1,0 +1,19 @@
+id = "advancedperipherals"
+name = "Advanced Peripherals"
+version = "0.1.0"
+description = "Peripherals and turtle upgrades for Mainframe's computers: chat, players, ores, energy, inventories and more"
+authors = ["igoriv91"]
+ported_from = { id = "advancedperipherals", version = "0.7.62b", license = "Apache-2.0", url = "https://github.com/IntelligenceModding/AdvancedPeripherals" }
+# A native mod: Rust in src/, compiled by the launcher against the game build [native] pins, beside data/ and assets/.
+api = "0.2"
+side = "both"
+# registries: "May add blocks, items, mob effects and entity types to your worlds".
+capabilities = ["registries"]
+
+[native]
+game = "26.4.1"
+horizon = "a397caeaceaf33013856fcc42e439022effa5edb"
+mixins = "4b21053b491513f3991272cca1898e39889de06c"
+
+[dependencies]
+mainframe = "^0.2"

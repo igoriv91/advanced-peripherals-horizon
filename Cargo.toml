@@ -1,0 +1,15 @@
+[package]
+name = "mod-advancedperipherals"
+version = "0.1.0"
+edition = "2024"
+license = "Apache-2.0"
+description = "Advanced Peripherals for Mainframe's computers, on Horizon"
+publish = false
+
+[dependencies]
+# Beside Mainframe's folder while it's worked on, so that both see one API crate. tools/bundle.py writes what the launcher wants: its
+# own SDK, and Mainframe from [dependencies] in horizon-mod.toml.
+horizon-mod-api = { path = "../mainframe-horizon/.horizon/sdk/api/crates/horizon-mod-api" }
+# By the name the launcher gives it: the mod's ID.
+mainframe = { path = "../mainframe-horizon", package = "mod-mainframe" }
+serde_json = "1"
